@@ -6,7 +6,6 @@ On the 2027 market for Research Scientist, Applied Scientist, and ML Engineer ro
 
 #### Selected Code & Benchmarks
 - [**cross-standard-agentic-benchmark**](https://github.com/benoitmarteau/cross-standard-agentic-benchmark): Clinical agentic retrieval benchmark across 5 healthcare data surfaces (Raw SQL, OMOP CDM, OMOP Source, FHIR REST, SQL-on-FHIR) over MIMIC-IV and Synthea (*IEEE BHI 2026*).
-- [**python-dqd**](https://github.com/benoitmarteau/python-dqd): Python implementation of the OHDSI Data Quality Dashboard for automated OMOP CDM validation across SQL Server, PostgreSQL, and Microsoft Fabric (*IEEE BHI 2024, 2025*).
 - [**sam3-sam3d-pipeline**](https://github.com/benoitmarteau/sam3-sam3d-pipeline): Text-prompted 2D-to-3D mesh extraction combining Meta SAM3 and SAM3D with a web 3D viewer and Docker/Apptainer/SLURM support (*IEEE ICIR 2025*, *IEEE Pulse 2026*).
 - [**Tree-of-Evidence**](https://github.com/micknn/Tree-of-Evidence-ToE) *(co-author)*: Sparse evidence search for faithful multimodal clinical grounding (*ACL 2026 Findings*).
 - [**Epistemic-Erosion**](https://github.com/micknn/Epistemic-Erosion) *(co-author)*: Evaluating clinical LLM reliability under linguistic uncertainty (*IJCNLP-AACL 2026*).
